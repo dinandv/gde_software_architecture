@@ -1,0 +1,152 @@
+27-01-2026 17:30 - Berichten en oproepen worden end-to-end versleuteld. Alleen mensen in deze chat kunnen ze lezen, beluisteren of delen. Meer informatie.
+26-01-2026 11:57 - ‎~ Alina Shmilove heeft de groep GDE Software Architecture 27.01.26 gemaakt
+27-01-2026 17:30 - Je bent deelnemer geworden via de uitnodigingslink van deze groep
+27-01-2026 17:30 - +972 50-555-4817: Welcome everyone to the Global Dev Experts Software Architecture course!
+We’ll be starting in 30 minutes — so this is the perfect moment to grab a coffee or tea, get comfortable, and get ready for a great session ahead.
+
+Here’s your link to join the Zoommeeting: https://us02web.zoom.us/j/88578126537?pwd=74NlxXb1EBiNgFbshQyoU4Ibq5y3Kh.1
+
+Looking forward to seeing you all soon! 🙂
+27-01-2026 18:02 - ‎+49 171 3158766 is lid geworden via een groepslink.
+27-01-2026 18:02 - ‎+380 95 899 7835 is lid geworden via een groepslink.
+27-01-2026 18:03 - ‎+48 572 417 808 is lid geworden via een groepslink.
+27-01-2026 19:17 - ‎+359 89 660 6735 is lid geworden via een groepslink.
+28-01-2026 08:36 - +1 (917) 619-9358: Hi everyone, hope you enjoyed your first lesson! :)
+
+I’m Jessie from our Student Success team. Just wanted to introduce myself and make sure you know that I’m here for any help you need or any questions you may have. Please save my numbers for your convenience. If you need anything, feel free to message me privately or tag me in the group.
+
+The recording of the first lesson has been uploaded to the Drive folder. If anyone is having trouble accessing the Drive for any reason, please let me know here and tag me, or send me a personal message, and I will be happy to assist you :)
+
+📌 You can tag me in the group using this number: +1-917-619-9358
+Please save these numbers for your convenience:
+📞 +1-917-619-9358
+📞 +1-917-813-5489
+📞+44 20 4600 1990
+
+Enjoy the training program! 🚀
+28-01-2026 08:37 - +972 50-555-4817: Good morning everyone!
+
+Thank you for a great first lesson — you were an excellent audience with thoughtful questions. It was a strong start!
+
+I’ve just uploaded the Lesson 1 materials to Google Drive:
+
+Lesson 1A Deck – Introduction to Architecture (Part 1)
+
+Lesson 1B Deck – Final Project
+
+HLD Template – High-Level Design Template for the Final Project
+
+Lesson 1 Summary
+
+Please note: pages 7–8 of the Lesson 1 Summary will be covered next week as we continue with Intro II and then move on to the first part of Architecture Patterns
+30-01-2026 08:55 - +972 50-555-4817: Good morning and Happy Friday everyone! 
+
+In Tuesdays lesson, there was a question on what is a mainframe. And that is a good question - as an architect you are almost constantly asking the question What.
+
+When I am faced with a new task, I usually start to look on asking what is new to me, what I don't know, and then learning more about them. Sometimes you have to start by just looking advertisement or info videos. If you are lucky you get valid and on-time documentation to read.
+
+For example once I was suddenly pulled in to design solution to integrate our payment service providers to our new treasury management software. As the new TMS had been provided by consulting company, and whose operation was mostly unknown to anyone, the only thing I got to start was looking at documentation and starting from there.
+
+Thus asking what is very important question. Now you had many questions about the Final Project, and indeed there are many "What is this" questions. I found this video about z/OS quite nice introduction. It is not mandatory to watch, so don't worry. But you do want to ask "What is z/OS" and then follow up with other What questions 😊
+
+https://youtu.be/I5tpoD4tCAg
+01-02-2026 15:52 - +972 50-555-4817: Hi Mike, Next lesson we'll continue the intro and cover Domain Driven Design (DDD), Hexagonal Architecture, C4, a quick look at TOGAF, then move into architecture patterns like microservices, event-driven, and more.
+03-02-2026 17:29 - +972 50-555-4817: Hey everyone! Quick reminder, our lecture kicks off in 30 minutes. We'll pick up the intro and dive into Domain Driven Design (DDD), Hexagonal Architecture, C4 model, a quick TOGAF overview, then architecture patterns.
+
+https://us02web.zoom.us/j/88578126537?pwd=74NlxXb1EBiNgFbshQyoU4Ibq5y3Kh.1
+
+See you soon! 😊
+03-02-2026 18:03 - ‎~ Anton Yurchenko is toegevoegd
+03-02-2026 21:03 - +381 62 1693170: For the next time, I would be interested in the taxonomy of everything that we mentioned today. Which is which? We mentioned hexagonal, layered, C4, synchronous, asynchronous, event-driven, etc. Are all of these software design patterns, architecture patterns, 
+principles…
+How is it all related and connected? Some sort of map that connects all of these concepts <Dit bericht is bewerkt>
+03-02-2026 21:04 - +44 7432 146671: Would it also be possible to consider using smth else for whiteboard tasks?
+03-02-2026 21:05 - +382 68 519 136: I'm creating Obsidian vault, we could've create a public repo and contribute, on voluntary basis of course.
+03-02-2026 21:08 - +51 957 568 076: Jukka, it would be great if you could use a digital pen for the diagrams or some diagramming tool for the sessions to better understand what's being explained.
+03-02-2026 21:25 - +972 50-555-4817: Yes, next time I will use. It is a promise 😊
+04-02-2026 11:38 - +34 644 27 22 72: @+1-917-619-9358 Hey Jessie was yesterday recording uploaded yet?
+I cant see that
+04-02-2026 11:50 - +1 (917) 619-9358: It is in the Gdrive now
+04-02-2026 11:51 - +34 644 27 22 72: Thanks 🙏
+04-02-2026 14:00 - +49 179 2851483: Hi Jukka, I have very basic question
+
+I know this is something I could google or ask chatgpt, but this group gives me direct access to the experts, which is especially valuable since I am quite new to software development.
+
+From your personal experience, what is the difference between a staff software engineer and a software architect?
+or is the staff engineer typically the person you communicate with most often for technical discussions?
+04-02-2026 15:16 - +972 50-555-4817: <Media weggelaten>
+Hi. Great question. The difference between Engineer and Architect is basically Depth vs. Breadth.
+
+As Staff Engineer you are assumed to be the top expert in your own field, and be the number one person that can handle any problem, small or large, with your deep knowledge and knowhow in your field.
+
+As architect you don't have the same technical depth, but what is assumed is that you have more holistic vision of what is happening in the platform, domain, service, etc..
+04-02-2026 15:18 - +972 50-555-4817: For example, we have had a case where our KYC backend which was based on Drools engine had grown large. It had two dedicated teams and two POs, and their work had gotten slower and slower due to ever expanding Drools/rules bloat. There was a pressure from mangement to get something done.
+
+As Architect my question was is it really good idea to continue using Drools? We have X-amount of developers whose job is add and maintain business rules. Could we for example some other software, like GoRules, which has UI allowing business to do more of the work that now requires developers. And if yes, would we migrate one of the teams, or both of the teams? What would be technically feasable in given time.
+
+Our Staff Engineers question instead was, "how can I split the mess now with given tools", and he spend I think around 1 year debugging, mapping, building scripts and tools, documenting everything, so that at the end of the day they could split the one Drools instance to two instances.
+04-02-2026 15:26 - +972 50-555-4817: In case of people who I am in contact, for sure in technical issues Staff and Principal engineers were the go to people, regarding projects and innitiatives it was Project Owners, Project Managers, Service Managers, etc... so wide variety 🙂
+04-02-2026 15:31 - +34 685 35 93 54: On top of what @⁨~Jukka Rohila⁩ said, I would add it depends (sometimes a lot) on the organization an their career path.
+
+I've seen considerable differences in what a Staff Engineer is depending on the company.
+
+In some of them it's just "something more than a senior", and some others involve some engineering management.
+
+Anyway, if you're looking for a specific position in a certain company, the best you can do is ask for the career path. Or, if it's not possible to have access to it, at least the expectations of the position you're interested.
+04-02-2026 16:03 - +49 179 2851483: Ok. Understood. Thanks a lot for the explanations!
+06-02-2026 12:16 - +972 50-555-4817: Happy Friday ☺️ I hope everyone is doing good. Just wanted to remind you guys that if you have any questions you can always post them in this WhatsApp group.
+06-02-2026 12:18 - +972 50-555-4817: That said, I wanted to correct one statement. You guys asked do architects need to talk with stakeholders to clear and work out requirements. I said without hesitation 'yes', but that is not the whole truth.
+
+My old colleague was total introvert and he didn't talk much. What he instead did was to listen. As architects you own the blueprint, the design, and many people naturally want to be in contact. If you are approachable and you listen on what people have to say, you are already half way through.
+06-02-2026 12:20 - +972 50-555-4817: In short, you don't have to so much talk, what is more important is that you listen. When you listen and incorporate the feedback into your design, you naturally align with your organisation and you have less need to justify or defend your design.
+
+Of course there are sometimes moments when you need to break existing mindset to bring out a new approach. And then you might need to do more talking ☺️
+06-02-2026 12:59 - +381 62 1693170: @⁨~Jukka Rohila⁩ 
+Hi Jukka, I have a question about the final project's goal. I don't recall if we clarified this: are we building a completely new system to eventually replace the old one, or are we creating a wrapper that allows the old and new systems to work together?
+06-02-2026 13:02 - +972 50-555-4817: @⁨~Ivan Urban⁩ Good question. To me it seemed like that the organisation wants to expand their e-banking capabilities while keeping their existing core banking platform.
+
+If you look at the human resources available for your project, that is more or less what you are able anyway to do.
+06-02-2026 13:05 - +381 62 1693170: @⁨~Jukka Rohila⁩ , Ok, thanks, thats what I thought based on the "The Vision" image.
+07-02-2026 10:20 - +420 608 122 432: I understand it’s database replication for faster reads, there are on average 2 bank transactions per user daily, so not many writes, but there will be significantly more reads of balance etc, so your writes go to on-prem db2 database, replicates to postgres for example on cloud, and you can read from there faster <Dit bericht is bewerkt>
+07-02-2026 16:16 - +972 50-555-4817: ‎IMG-20260207-WA0000.jpg (bestand bijgevoegd)
+Good discussion everybody. 
+
+I have bad feeling that the CTO made some nice but over simplified diagrams to the managent board, and after they gave their blessing to go forward, we now need to work this vision.
+
+It might be also that we have conflicting requirements, and we might to want to challenge, for example...
+
+•  Additionally, the on-prem design syncs to a cloud environment
+•  Both on-premises and cloud environments run new digital services (some can legally run only on-prem, others can run in the cloud)
+
+What does this mean? Does the management want to use cloud for DR of on-prem? Or does management want to minimize the DR environment for on-prem services? 
+
+I swear, if we would have smarter people in the management, our job would be so much more easier!
+08-02-2026 13:23 - +972 50-555-4817: Hi and good Sunday! I got a good question, and I want to share my answer to it 🙂 
+
+QUESTION: We discussed architecture designs like DDD and C4, plus patterns like event-driven design and microservices. Do they all fall under "architecture designs"? What's the difference between them, and how do they fit together in a real project (e.g., with domains and services)?
+
+ANSWER: All mentioned concepts belong to software architecture but operate at different levels, addressing distinct concerns. Here's a breakdown:
+
+* DDD (Domain-Driven Design): A modeling/design approach. Answers: How do we model business domains and their boundaries? (e.g., subdomains, bounded contexts).
+* C4 Model: A visualization/documentation approach. Answers: How do we draw and communicate the architecture clearly? (four zoom levels: Context → Containers → Components → Code).
+* Microservices: An architectural style. Answers: How do we split the system into independently deployable services?
+* Event-Driven Design: An architectural style. Answers: How do components communicate asynchronously via events? (loose coupling, scalability).
+​
+They complement each other: Use DDD for domain modeling → microservices for deployment boundaries → event-driven for communication → C4 to document it all.
+
+Real-World Example (Kindred Platform)
+
+Our platform used event-driven microservices architecture:
+
+* Domains (DDD): Grouped related microservices (e.g., Payments Domain with its own managers).
+* Microservices: Individual deployables like "Net Deposit Limit" service.
+* Communication: Async events between services.
+
+C4 Mapping:
+
+Level 1 (Context): "Payments Domain" = one SYSTEM
+↳ Level 2 (Containers): "Net Deposit Limit API" + "Net Deposit Limit DB" = CONTAINERS
+↳ Level 3 (Components): Internal modules like "Limit Checker"
+
+Key takeaway: Pick the right tool for your architecture level—don't mix them! <Dit bericht is bewerkt>
+09-02-2026 15:07 - ‎~ Global Dev Experts Student Services heeft ~ Matteo Knight 🤘🏼 verwijderd
